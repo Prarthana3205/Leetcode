@@ -1,8 +1,6 @@
 // 1140. Stone Game II
 // https://leetcode.com/problems/stone-game-ii/
 
-// BRAINROTTTT
-
 import java.util.Arrays;
 class Solution {
     int dp[][];

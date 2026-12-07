@@ -1,6 +1,7 @@
 // 118. Pascals Triangle
 // https://leetcode.com/problems/pascals-triangle/
 
+import java.util.*;
 class Solution {
     public List<List<Integer>> generate(int numRows) {
         List<List<Integer>> result=new ArrayList<>();

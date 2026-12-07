@@ -1,8 +1,6 @@
 // 715. Range Module
 // https://leetcode.com/problems/range-module/description/
 
-// BRAINROTTTT Q
-
 import java.util.*;
 class RangeModule {
 

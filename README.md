@@ -80,6 +80,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Java](Medium/215.java) | Medium |
 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | [Java](Medium/221.java) | Medium |
 | 223 | [Rectangle Area](https://leetcode.com/problems/rectangle-area/) | [Java](Medium/223.java) | Medium |
+| 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [Java](Easy/232.java) | Easy |
 | 233 | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | [Java](Hard/233.java) | Hard |
 | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | [Java](Hard/239.java) | Hard |
 | 262 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | [SQL](SQL/Hard/262.sql) | Hard |
@@ -93,6 +94,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 352 | [Data Stream as Disjoint Intervals](https://leetcode.com/problems/data-stream-as-disjoint-intervals/) | [Python](Hard/352.py) | Hard |
 | 355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | [Java](Medium/355.java) | Medium |
 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | [Java](Medium/371.java) | Medium |
+| 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | [Java](Medium/373.java) | Medium |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | [Java](Medium/378.java) | Medium |
 | 380 | [Insert Delete Getrandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | [Python](Medium/380.py) | Medium |
 | 381 | [Insert Delete Getrandom O(1) Duplicates Allowed](https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/) | [Java](Hard/381.java) | Hard |
@@ -102,9 +104,11 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Java](Medium/453.java) | Medium |
 | 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | [C](Hard/460.c); [Java](Hard/460.java) | Hard |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [Java](Medium/462.java) | Medium |
+| 482 | [License Key Formatting](https://leetcode.com/problems/license-key-formatting/) | [Java](Easy/482.java) | Easy |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | [Java](Easy/485.java) | Easy |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | [Python](Medium/498.py) | Medium |
 | 503 | [Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/) | [Java](Medium/503.java) | Medium |
+| 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | [Java](Easy/520.java) | Easy |
 | 550 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | [SQL](SQL/Medium/550.sql) | Medium |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | [SQL](SQL/Medium/570.sql) | Medium |
 | 577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | [SQL](SQL/Easy/577.sql) | Easy |
@@ -124,6 +128,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | [Java](Easy/728.java) | Easy |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | [Java](Medium/739.java) | Medium |
 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | [Java](Easy/812.java) | Easy |
+| 831 | [Masking Personal Information](https://leetcode.com/problems/masking-personal-information/) | [Java](Medium/831.java) | Medium |
 | 833 | [Projection Area of 3D Shapes](https://leetcode.com/problems/projection-area-of-3d-shapes/) | [Java](Easy/833.java) | Easy |
 | 847 | [Shortest Path Visiting All Nodes](https://leetcode.com/problems/shortest-path-visiting-all-nodes/) | [C](Hard/847.c); [Java](Hard/847.java) | Hard |
 | 856 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | [Java](Medium/856.java) | Medium |
@@ -133,6 +138,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 1015 | [Smallest Integer Divisible by K](https://leetcode.com/problems/smallest-integer-divisible-by-k/) | [Java](Medium/1015.java) | Medium |
 | 1032 | [Stream of Characters](https://leetcode.com/problems/stream-of-characters/) | [Python](Hard/1032.py) | Hard |
 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | [C](Medium/1038.c) | Medium |
+| 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | [Java](Easy/1046.java) | Easy |
 | 1068 | [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | [SQL](SQL/Easy/1068.sql) | Easy |
 | 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | [SQL](SQL/Medium/ProductSales.sql) | Medium |
 | 1075 | [Project Employees I](https://leetcode.com/problems/project-employees-i/) | [SQL](SQL/Easy/1075.sql) | Easy |
@@ -148,6 +154,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | [SQL](SQL/Easy/1280.sql) | Easy |
 | 1321 | [Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | [SQL](SQL/Medium/1321.sql) | Medium |
 | 1327 | [List the Products Ordered in a Period](https://leetcode.com/problems/list-the-products-ordered-in-a-period/) | [SQL](SQL/Easy/1327.sql) | Easy |
+| 1354 | [Construct Target Array with Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums/) | [Java](Hard/1354.java) | Hard |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | [Java](Easy/1365.java) | Easy |
 | 1373 | [Maximum Sum BST in Binary Tree](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/) | [C](Medium/1373.c) | Medium |
 | 1378 | [Replace Employee ID with the Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | [SQL](SQL/Easy/1378.sql) | Easy |
@@ -168,6 +175,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 1661 | [Average Time of Process Per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | [SQL](SQL/Easy/1661.sql) | Easy |
 | 1667 | [Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | [SQL](SQL/Easy/1667.sql) | Easy |
 | 1683 | [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | [SQL](SQL/Easy/1683.sql) | Easy |
+| 1700 | [Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/) | [Java](Easy/1700.java) | Easy |
 | 1716 | [Calculate Money in Leetcode Bank](https://leetcode.com/problems/calculate-money-in-leetcode-bank/) | [C](Easy/1716.c) | Easy |
 | 1731 | [The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | [SQL](SQL/Easy/1731.sql) | Easy |
 | 1757 | [Products with Low Fat and Recyclable](https://leetcode.com/problems/products-with-low-fat-and-recyclable/) | [SQL](SQL/Easy/1757.sql) | Easy |
@@ -180,6 +188,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | [SQL](SQL/Medium/1934.sql) | Medium |
 | 1975 | [Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum/) | [Java](Medium/1975.java) | Medium |
 | 2043 | [Simple Bank System](https://leetcode.com/problems/simple-bank-system/) | [Java](Medium/2043.java) | Medium |
+| 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | [Java](Easy/2073.java) | Easy |
 | 2080 | [Range Frequency Queries](https://leetcode.com/problems/range-frequency-queries/) | [Java](Medium/2080.java) | Medium |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Python](Hard/2097.py) | Hard |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | [Java](Easy/2485.java) | Easy |
