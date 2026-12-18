@@ -7,7 +7,9 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Java](Easy/1.java) | Easy |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Java](Medium/2.java) | Medium |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](Medium/3.java) | Medium |
+| 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Java](Hard/4.java) | Hard |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Python](Medium/5.py) | Medium |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [Java](Medium/7.java) | Medium |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [Java](Easy/9.java) | Easy |
 | 11 | [Container with Most Water](https://leetcode.com/problems/container-with-most-water/) | [C](Medium/11.c) | Medium |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | [Java](Medium/12.java) | Medium |
@@ -38,6 +40,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | [C](Medium/73.c) | Medium |
 | 74 | [Search a 2d Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | [Java](Medium/74.java) | Medium |
 | 79 | [Word Search](https://leetcode.com/problems/word-search/) | [Java](Medium/79.java) | Medium |
+| 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | [Java](Easy/83.java) | Easy |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | [C](Hard/84.c); [Java](Hard/84.java) | Hard |
 | 85 | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | [Java](Hard/85.java) | Hard |
 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | [Java](Medium/89.java) | Medium |
@@ -74,6 +77,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | [SQL](SQL/Easy/197.sql) | Easy |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Java](Medium/200.java) | Medium |
 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | [Java](Medium/204.java) | Medium |
+| 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [Java](Easy/206.java) | Medium |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | [Java](Medium/207.java) | Medium |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | [Java](Medium/209.java) | Medium |
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | [Java](Medium/210.java) | Medium |
@@ -89,6 +93,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | [Java](Medium/287.java) | Medium |
 | 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | [Java](Hard/295.java) | Hard |
 | 310 | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | [Java](Medium/310.java) | Medium |
+| 328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | [Java](Medium/328.java) | Medium |
 | 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | [Java](Hard/329.java) | Hard |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [Java](Medium/347.java) | Medium |
 | 352 | [Data Stream as Disjoint Intervals](https://leetcode.com/problems/data-stream-as-disjoint-intervals/) | [Python](Hard/352.py) | Hard |
@@ -102,6 +107,7 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | [Java](Medium/443.java) | Medium |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [Java](Easy/448.java) | Easy |
 | 453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | [Java](Medium/453.java) | Medium |
+| 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | [Java](Easy/459.java) | Easy |
 | 460 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | [C](Hard/460.c); [Java](Hard/460.java) | Hard |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | [Java](Medium/462.java) | Medium |
 | 482 | [License Key Formatting](https://leetcode.com/problems/license-key-formatting/) | [Java](Easy/482.java) | Easy |
@@ -123,10 +129,12 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | [SQL](SQL/Medium/626.sql) | Medium |
 | 636 | [Exclusive Time of Functions](https://leetcode.com/problems/exclusive-time-of-functions/) | [Java](Medium/636.java) | Medium |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | [Java](Easy/645.java) | Easy |
+| 686 | [Repeated String Match](https://leetcode.com/problems/repeated-string-match/) | [Java](Medium/686.java) | Medium |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | [C](Easy/703.c) | Easy |
 | 715 | [Range Module](https://leetcode.com/problems/range-module/) | [Java](Hard/715.java) | Hard |
 | 728 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | [Java](Easy/728.java) | Easy |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | [Java](Medium/739.java) | Medium |
+| 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | [Java](Easy/796.java) | Easy |
 | 812 | [Largest Triangle Area](https://leetcode.com/problems/largest-triangle-area/) | [Java](Easy/812.java) | Easy |
 | 831 | [Masking Personal Information](https://leetcode.com/problems/masking-personal-information/) | [Java](Medium/831.java) | Medium |
 | 833 | [Projection Area of 3D Shapes](https://leetcode.com/problems/projection-area-of-3d-shapes/) | [Java](Easy/833.java) | Easy |
