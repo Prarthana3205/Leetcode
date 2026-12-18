@@ -9,14 +9,21 @@ A collection of LeetCode solutions in Java, C, Python and SQL, organized by diff
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](Medium/3.java) | Medium |
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Java](Hard/4.java) | Hard |
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Python](Medium/5.py) | Medium |
+| 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | [Java](Medium/6.java) | Medium |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [Java](Medium/7.java) | Medium |
+| 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | [Java](Medium/8.java) | Medium |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [Java](Easy/9.java) | Easy |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | [Java](Hard/10.java) | Hard |
 | 11 | [Container with Most Water](https://leetcode.com/problems/container-with-most-water/) | [C](Medium/11.c) | Medium |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | [Java](Medium/12.java) | Medium |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [Java](Easy/13.java) | Easy |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | [Java](Easy/14.java) | Easy |
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | [Java](Medium/15.java) | Medium |
 | 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | [C](Medium/16.c) | Medium |
 | 18 | [4Sum](https://leetcode.com/problems/4sum/) | [Java](Medium/18.java) | Medium |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [Java](Medium/19.java) | Medium |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | [Java](Easy/20.java) | Easy |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [Java](Easy/21.java) | Easy |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | [Java](Medium/22.java) | Medium |
 | 23 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [Java](Hard/23.java) | Hard |
 | 30 | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | [Java](Hard/30.java) | Hard |
